@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio Supremo - Game Legend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash-screen">
+    <h1 class="logo">🎮 Game Legend</h1>
+    <p class="sub">Apresenta</p>
+</div>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<div id="game-container" style="display:none;">
+
+    <h1>🧠 Desafio Supremo</h1>
+
+    <!-- MENU -->
+    <div id="menu">
+        <button onclick="startGame('facil')">Fácil</button>
+        <button onclick="startGame('medio')">Médio</button>
+        <button onclick="startGame('dificil')">Difícil</button>
+        <button onclick="abrirRanking()">🏆 Ver Ranking</button>
+    </div>
+
+    <!-- PERGUNTA -->
+    <p id="question"></p>
+    <div id="answers"></div>
+
+    <!-- INFO JOGO -->
+    <div class="info-jogo">
+        <p>QI: <span id="score">0</span></p>
+        <p>Tempo: <span id="timer">00:00</span></p>
+        <p id="contador-perguntas"></p>
+    </div>
+
+    <!-- BARRA -->
+    <div class="barra-container">
+        <div id="barra-progresso"></div>
+    </div>
+
+    <button onclick="restartGame()">🔄 Repetir</button>
+
+    <!-- VERSÃO -->
+    <div id="versao">
+        Version 0.1
+    </div>
+
+    <footer>
+        © 2026 Game Legend - Todos os direitos reservados
+    </footer>
+
+</div>
+
+<!-- RANKING -->
+<div id="ranking-container" style="display:none;">
+    <h2>🏆 Ranking</h2>
+
+    <h3>Fácil</h3>
+    <ul id="ranking-facil"></ul>
+
+    <h3>Médio</h3>
+    <ul id="ranking-medio"></ul>
+
+    <h3>Difícil</h3>
+    <ul id="ranking-dificil"></ul>
+
+    <button onclick="fecharRanking()">Fechar</button>
+</div>
+
+<audio id="somAcerto" src="sounds/acerto.mp3"></audio>
+<audio id="somErro" src="sounds/erro.mp3"></audio>
+
+<script src="facil.js"></script>
+<script src="medio.js"></script>
+<script src="dificil.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
